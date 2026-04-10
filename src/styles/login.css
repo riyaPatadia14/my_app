@@ -1,0 +1,72 @@
+.input-wrapper {
+  position: relative;
+  width: 85%;
+  margin-bottom: 8px;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  margin: 12px 0px 12px 25px;
+  label {
+   display: flex;
+   justify-content: start;
+  }
+}
+
+.input-field {
+  width: 100%;
+  font-size: 12px;
+  line-height: 2.43;
+}
+
+.input-field:hover,
+.input-field:focus {
+  outline: none;
+  box-shadow: none;
+  border-color: none; 
+}
+
+.input-icon {
+  position: absolute;
+  right: 20px;
+  top: 72%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: flex-start; 
+  align-items: center;      
+  margin: 0 auto;   
+}
+
+.login_row {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.input-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.input-label {
+  font-size: 12px;
+}
+
+.forgot-link {
+  font-size: 12px;
+  text-decoration: none;
+  color: #4052D6;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
